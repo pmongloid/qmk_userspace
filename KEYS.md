@@ -21,7 +21,7 @@ Tapping Term은 탭과 홀드를 구분하는 시간입니다. 기본값은 200m
 
 - 늘리면 타이핑 중 실수로 모드가 걸리는 일이 줄고, 줄이면 모드가 더 빨리 걸립니다.
 - Argos의 Tapping Term과 같은 값을 바꾸며, 바로 저장됩니다.
-- 간격과 범위는 `config.h`의 `TAPPING_TERM_STEP`, `TAPPING_TERM_MIN`, `TAPPING_TERM_MAX`로 바꿉니다.
+- 간격과 범위는 `keyboards/bastardkb/charybdis/4x6/keymaps/my_keymap/config.h`의 `TAPPING_TERM_STEP`, `TAPPING_TERM_MIN`, `TAPPING_TERM_MAX`로 바꿉니다.
 
 ## Repeat Key
 
